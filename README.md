@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @dan669oi
 - 👀 I’m interested in opensource
-- 🌱 I’m currently learning Elementary os, MX Linux
+- 🌱 I’m currently on Soplos Linux Tyson
 - 💞️ I’m looking to collaborate on translate to Czech, graphical interface
 - 📫 How to reach me dan.tomsu@icloud.com
 
